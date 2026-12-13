@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Accounts Gmail</title>
+
+    <!-- font awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- style.css -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="row d-flex js-sp-between align-items">
+                    <div class="d-flex align-items">
+                        <div class="bars">
+                            <a class="nav-bars" href="#"><i class="fa-solid fa-bars"></i></a>
+                        </div>
+
+                        <a class="navbar-brand" href="#"><img src="image/logo-email.png" alt=""></a>
+                    </div>
+
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link" href="#"><i class="fa-solid fa-user"></i></a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main class="main">
+        <!-- Start hero-banner -->
+        <section class="hero-banner">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="card">
+                            <div class="email-top js-content-center">
+                                <a class="email" href="#"
+                                    onclick="copyToClipboard(event, 'probablycambodia@gmail.com')">probablycambodia@gmail.com</a>
+                            </div>
+                            <div class="image-profile js-content-center">
+                                <img src="image/image-profile.PNG" alt="">
+                            </div>
+                            <p class="name">Pech Boris</p>
+                            <div class="manage-account">
+                                <a class="manage-link" href="#">Manage your Google Account</a>
+                            </div> <!-- Start information -->
+                            <div class="information">
+                                <ul class="infor">
+                                    <li class="infor-item d-flex-js-sp-between border-radius-top">
+                                        <p>Hide more Account</p>
+                                        <a class="drop-up" href="#"><i class="fa-solid fa-chevron-up"></i></a>
+                                    </li>
+                                    <li class="infor-item">
+                                        <a class="ico-email" href="#" onclick="handleLinkClick(event)">
+                                            <img src="image/ico-pon-rathana.PNG" alt=""
+                                                onclick="handleImageClick(event)">
+                                        </a>
+                                        <div class="margin-left">
+                                            <h1>Pon Rathana 01</h1>
+                                            <a class="infor-link" href="#"
+                                                onclick="copyToClipboard(event, 'rathanapaszon01@gmail.com')">rathanapaszon01@gmail.com</a>
+                                        </div>
+                                    </li>
+
+                                    <!-- Infor End Bottom -->
+                                    <li class="infor-item">
+                                        <a class="add-an-icon" href="#"><i class="fa-solid fa-plus"></i></a>
+                                        <a class="add-an-text" href="#">Add another account</a>
+                                    </li>
+                                    <li class="infor-item border-radius-bottom">
+                                        <a class="add-an-icon A1" href="#"><i
+                                                class="fa-solid fa-arrow-right-from-bracket"></i></a>
+                                        <a class="add-an-text A2" href="#">Sing out of all account</a>
+                                    </li>
+                                </ul>
+                            </div> <!-- End information -->
+                            <!-- Start policy -->
+                            <div class="policy">
+                                <a class="policy-link" href="#">Privacy Policy</a>
+                                <a class="policy-icon" href="#"><i class="fa-solid fa-compass"></i></a>
+                                <a class="policy-link" href="#">Terms of Service</a>
+                            </div>
+                            <!-- End policy -->
+                            <!-- Start Hidden message element -->
+                            <div id="copy-message">Copied &nbsp; <i class="fa-regular fa-copy cover-color"></i></div>
+                            <!-- End Hidden message element -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- End hero-banner -->
+
+    <!-- script.js -->
+    <script src="javaScript/script.js"></script>
+</body>
+
+</html>
